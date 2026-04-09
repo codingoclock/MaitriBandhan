@@ -1,0 +1,54 @@
+# MaitriBandhan - Unified Project Requirements
+# 
+# SYSTEM REQUIREMENTS
+# - Python 3.11+
+# - Node.js 22+ (required for frontend build)
+# - npm 9+ (comes with Node)
+#
+# INSTALLATION PRIORITY:
+# 1. Install Python 3.11+
+# 2. Install Node.js 22+
+# 3. Create Python virtual environment: python3 -m venv venv
+# 4. Activate venv: source venv/bin/activate
+# 5. Install Python dependencies: pip install -r requirements.txt
+# 6. Install Node dependencies: npm install
+# 7. Start servers: ./start-dev.sh
+#
+# This file contains all Python dependencies for the FastAPI backend
+# Install with: pip install -r requirements.txt
+
+# FastAPI & Web Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# Database & ORM
+sqlalchemy==2.0.23
+psycopg2-binary==2.9.9
+pymongo==4.6.1
+motor==3.3.2
+
+# Data Validation & Settings
+pydantic==2.5.0
+pydantic-settings==2.1.0
+python-dotenv==1.0.0
+
+# File Handling
+aiofiles==23.2.1
+
+# Security & Authentication
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt==4.1.1
+
+# OCR (Optical Character Recognition)
+# Requirements:
+#   - System: brew install tesseract (macOS) or apt-get install tesseract-ocr (Linux)
+pytesseract==0.3.10
+easyocr==1.7.0
+pillow==10.1.0
+
+# NLP (Natural Language Processing)
+# Auto-downloads models on first use (~100-150MB each)
+spacy==3.7.2
+nltk==3.8.1

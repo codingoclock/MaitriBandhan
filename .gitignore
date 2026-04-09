@@ -1,0 +1,472 @@
+# ============================================================================
+# LOGS & DEBUG FILES
+# ============================================================================
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+pip-log.txt
+pip-delete-this-directory.txt
+*.egg-info/
+dist-info/
+.pytest_cache/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# ============================================================================
+# DEPENDENCIES & NODE MODULES
+# ============================================================================
+node_modules
+dist
+dist-ssr
+*.local
+pnpm-lock.yaml
+package-lock.json
+yarn.lock
+
+# Python virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+build/
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ============================================================================
+# ENVIRONMENT & CONFIGURATION
+# ============================================================================
+.env
+.env.local
+.env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.*.example
+.env.example
+.secrets
+.secrets.local
+
+# ============================================================================
+# EDITOR & IDE
+# ============================================================================
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+.idea
+.idea_modules
+*.iml
+*.iws
+*.ipr
+.project
+.pydevproject
+.settings/
+*.sublime-workspace
+*.sublime-project
+.DS_Store
+.AppleDouble
+.LSOverride
+*.cer
+*.keystore
+*.swp
+*.swo
+*~
+.vscode-test
+.history/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.atom
+.buildlog
+.c9/
+*.cover
+.venv
+.ruff_cache/
+
+# ============================================================================
+# BUILD OUTPUTS
+# ============================================================================
+build/
+.next/
+out/
+dist/
+dist-ssr/
+*.tsbuildinfo
+.cache/
+.parcel-cache/
+.vite/
+coverage/
+.nyc_output/
+.publish/
+
+# ============================================================================
+# DATABASE & STORAGE
+# ============================================================================
+*.db
+*.sqlite
+*.sqlite3
+maitribandhan.db
+*.sql
+
+# ============================================================================
+# OS GENERATED FILES
+# ============================================================================
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.directory
+.Spotlight-V100
+.Trashes
+.VolumeIcon.icns
+.TemporaryItems
+.AppleDB
+.AppleDesktop
+network.lock
+Network Trash Folder
+Temporary Items
+.fseventsd
+
+# ============================================================================
+# RUNTIME DATA
+# ============================================================================
+pids
+*.pid
+*.seed
+*.pid.lock
+*.rdb
+
+# ============================================================================
+# SYSTEM FILES & CRASHES
+# ============================================================================
+*.dump
+*.stackdump
+core.*
+vgcore.*
+
+# ============================================================================
+# DEVELOPMENT & DEPLOYMENT
+# ============================================================================
+.dev-ports.json
+.dev-server.json
+.firebase/
+.firebaserc
+firebase-debug.log
+.netlify/
+vercel.json
+.vercel/
+
+# ============================================================================
+# PUBLIC ASSETS
+# ============================================================================
+public/assets
+public/uploads
+public/temp
+public/*.zip
+public/*.tar.gz
+
+# ============================================================================
+# GENERATED & TEMPORARY FILES
+# ============================================================================
+.api/
+.tmp/
+tmp/
+temp/
+*.tmp
+*.bak
+*.backup
+*.swp
+*.swo
+*~
+._*
+.import-*
+
+# ============================================================================
+# SSL & CERTIFICATES
+# ============================================================================
+.ssl/
+*.pem
+*.key
+*.crt
+*.cert
+*.pfx
+*.p12
+*.p8
+ssl/
+certificates/
+
+# ============================================================================
+# AI ASSISTANT & DEVELOPMENT TOOLS
+# ============================================================================
+.claude/
+.copilot/
+.aider/
+.ai-generated/
+.llm-history/
+
+# ============================================================================
+# DOCKER & CONTAINERS
+# ============================================================================
+.dockerignore
+docker-compose.override.yml
+.docker/
+*.docker
+
+# ============================================================================
+# CI/CD & GITHUB
+# ============================================================================
+.github/workflows/
+!.github/workflows/ci.yml
+!.github/workflows/deploy.yml
+.circleci/
+.gitlab-ci.yml
+.travis.yml
+.drone.yml
+azure-pipelines.yml
+
+# ============================================================================
+# SENSITIVE DATA
+# ============================================================================
+.secrets
+secrets.json
+credentials.json
+oauth_config.json
+api_keys.json
+*.key
+*.pem
+
+# ============================================================================
+# LARGE & BINARY FILES (GitHub LFS)
+# ============================================================================
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.zip
+*.tar.gz
+*.tar
+*.7z
+*.rar
+*.dmg
+*.iso
+*.exe
+*.msi
+*.pkg
+
+# ============================================================================
+# CACHE & TEMPORARY DIRECTORIES
+# ============================================================================
+.eslintcache
+.stylelintcache
+.prettier-ignore
+.next/cache
+.cache/
+*.cache
+node_cache/
+pip_cache/
+gradle/
+.m2/
+
+# ============================================================================
+# OS FILES
+# ============================================================================
+.DS_Store
+.AppleDouble
+.LSOverride
+.TemporaryItems
+.Trash-*
+# Thumbnails
+._*
+# Files that might appear on external disk
+.Spotlight-V100
+.Trashes
+# Directories potentially created on remote AFP share
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+# Windows
+$RECYCLE.BIN/
+ehthumbs.db
+Thumbs.db
+
+# ============================================================================
+# IDE-SPECIFIC FILES
+# ============================================================================
+.vscode-test
+.vscode_extensions
+.vscode/*.log
+.vscode/tasks.json
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/launch.json
+.VSCodeCounter/
+.codeshot/
+
+# ============================================================================
+# PYTHON-SPECIFIC
+# ============================================================================
+.Python
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.tox/
+.pytest_cache/
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+
+# ============================================================================
+# NODE-SPECIFIC (ADDITIONAL)
+# ============================================================================
+lerna-debug.log*
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+pids/
+
+# ============================================================================
+# UPLOADED FILES & MEDIA
+# ============================================================================
+uploads/
+uploads/*
+!uploads/.gitkeep
+media/
+media/*
+!media/.gitkeep
+temp/
+temp/*
+!temp/.gitkeep
+
+# ============================================================================
+# DATABASE BACKUPS & MIGRATIONS
+# ============================================================================
+*.backup
+*.sql
+*.dump
+migrations/versions/
+db/
+database/
+
+# ============================================================================
+# NPM & YARN
+# ============================================================================
+.npm
+.eslintignore
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+
+# ============================================================================
+# POETRY (PYTHON PACKAGE MANAGER)
+# ============================================================================
+poetry.lock
+dist/
+build/
+
+# ============================================================================
+# VISUAL STUDIO & RIDER
+# ============================================================================
+.vs/
+.rider/
+.idea/
+.idea_modules/
+*.iml
+*.iws
+*.ipr
+out/
+.gradle/
+.gradle
+gradlew
+gradlew.bat
+
+# ============================================================================
+# COMMON PROBLEMATIC FILES FOR GIT/GITHUB
+# ============================================================================
+# Large files (> 100MB should be in LFS if needed)
+*.bin
+*.obj
+*.o
+*.so
+*.dylib
+*.dll
+*.exe
+*.app
+# Binary files
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.rar
+*.tar
+*.tar.gz
+*.7z
+# Media files
+*.mp3
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.flv
+*.wmv
+*.webm
+# Archives
+*.tar.bak
+*.tar.gz.bak
+# Compiled files
+*.com
+*.class
+*.dll
+*.exe
+*.o
+*.so
+.LoaderLock?
